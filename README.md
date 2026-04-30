@@ -6,7 +6,7 @@ HYVE Data Core is a software-first storage engine and desktop app. It turns file
 
 Created by Anthony S. Owens with VibeSoftware Solutions in Wilson, NC.
 
-Public contact: mAJIXX@VIBESOFTWARESOLUTIONS.COM
+Public contact: MAJIXX@VIBESOFTWARESOLUTIONS.COM
 
 ## What It Does
 
