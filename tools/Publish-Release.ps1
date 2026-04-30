@@ -38,7 +38,12 @@ try {
         -o $cliOut
 
     Copy-Item -LiteralPath ".\README.md" -Destination (Join-Path $releasePath "README.md") -Force
-    Copy-Item -LiteralPath ".\docs\*" -Destination $docsOut -Recurse -Force
+
+    Copy-Item -Path ".\docs\*.md" -Destination $docsOut -Force
+    $publicDocsOut = Join-Path $docsOut "public"
+    New-Item -ItemType Directory -Force -Path $publicDocsOut | Out-Null
+    Copy-Item -Path ".\docs\public\*.pdf", ".\docs\public\*.docx" -Destination $publicDocsOut -Force
+
     Copy-Item -LiteralPath ".\assets\branding" -Destination $assetsOut -Recurse -Force
 
     @"
