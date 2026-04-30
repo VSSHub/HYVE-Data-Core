@@ -30,6 +30,7 @@ DefaultDirName={autopf}\HYVE Data Core
 DefaultGroupName=HYVE Data Core
 DisableProgramGroupPage=yes
 InfoBeforeFile={#ReleaseDir}\README.md
+LicenseFile={#ReleaseDir}\LICENSE
 OutputDir={#OutputDir}
 OutputBaseFilename=HYVE-Data-Core-Setup-v{#MyAppVersion}-{#MyRuntime}
 SetupIconFile=..\assets\branding\hyve-data-core.ico

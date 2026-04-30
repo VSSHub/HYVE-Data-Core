@@ -194,6 +194,8 @@ Desktop app
 CLI executable
 Docs
 Brand assets
+LICENSE
+THIRD-PARTY-NOTICES.md
 SHA256SUMS.txt
 Launch-HYVE-Data-Core.cmd
 hyvedatacore.cmd
@@ -223,10 +225,15 @@ Product: HYVE Data Core
 
 ## License
 
-HYVE Data Core is publicly viewable/proprietary software. You may download,
-install, run, and evaluate it, but commercial redistribution, rebranding,
-hosted service use, or reuse of the source code requires written permission
-from VibeSoftware Solutions. See [LICENSE](LICENSE).
+HYVE Data Core is source-available proprietary software under the HYVE Data
+Core Software License. Public access to this repository does not make the
+project open source, public domain, Apache-licensed, MIT-licensed, GPL-licensed,
+or free for commercial reuse.
+
+You may download, install, run, and evaluate HYVE Data Core, but commercial
+redistribution, rebranding, hosted service use, or reuse of the source code
+requires written permission from VibeSoftware Solutions. See [LICENSE](LICENSE)
+and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Release Status
 

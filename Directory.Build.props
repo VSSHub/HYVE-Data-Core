@@ -1,0 +1,19 @@
+<Project>
+  <PropertyGroup>
+    <Company>VibeSoftware Solutions</Company>
+    <Authors>Anthony S. Owens</Authors>
+    <Copyright>Copyright (C) 2026 Anthony S. Owens / VibeSoftware Solutions</Copyright>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/VSSHub/HYVE-Data-Core</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>HYVE;DataCore;encrypted-storage;verification;recovery;source-available;proprietary</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(IsPackable)' != 'false'">
+    <None Include="$(MSBuildThisFileDirectory)LICENSE" Pack="true" PackagePath="" />
+    <None Include="$(MSBuildThisFileDirectory)README.md" Pack="true" PackagePath="" />
+    <None Include="$(MSBuildThisFileDirectory)THIRD-PARTY-NOTICES.md" Pack="true" PackagePath="" Condition="Exists('$(MSBuildThisFileDirectory)THIRD-PARTY-NOTICES.md')" />
+  </ItemGroup>
+</Project>
