@@ -39,6 +39,7 @@ try {
 
     Copy-Item -LiteralPath ".\README.md" -Destination (Join-Path $releasePath "README.md") -Force
     Copy-Item -LiteralPath ".\LICENSE" -Destination (Join-Path $releasePath "LICENSE") -Force
+    Copy-Item -LiteralPath ".\NOTICE" -Destination (Join-Path $releasePath "NOTICE") -Force
     Copy-Item -LiteralPath ".\THIRD-PARTY-NOTICES.md" -Destination (Join-Path $releasePath "THIRD-PARTY-NOTICES.md") -Force
 
     Copy-Item -Path ".\docs\*.md" -Destination $docsOut -Force

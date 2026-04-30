@@ -1,11 +1,11 @@
 # Third-Party Notices
 
-HYVE Data Core is owned by Anthony S. Owens and VibeSoftware Solutions and is
-licensed under the HYVE Data Core Software License in `LICENSE`.
+HYVE Data Core is licensed under the Apache License, Version 2.0. See
+`LICENSE` and `NOTICE`.
 
 HYVE Data Core also uses third-party software packages. Those packages remain
-governed by their own licenses. The HYVE license does not replace or modify
-the licenses of third-party components.
+governed by their own licenses. The Apache-2.0 license for HYVE Data Core does
+not replace or modify the licenses of third-party components.
 
 This notice is based on the NuGet dependency metadata used by the v1.0.0
 Windows release.
