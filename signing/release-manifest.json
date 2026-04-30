@@ -1,0 +1,33 @@
+{
+  "product": "HYVE Data Core",
+  "creator": "Anthony S. Owens",
+  "publisher": "VibeSoftware Solutions",
+  "publisherLocation": "Wilson, NC",
+  "contactEmail": "mAJIXX@VIBESOFTWARESOLUTIONS.COM",
+  "version": "1.0.0",
+  "runtime": "win-x64",
+  "artifacts": [
+    {
+      "type": "installer",
+      "path": "releases/installer/HYVE-Data-Core-Setup-v1.0.0-win-x64.exe",
+      "hashPath": "releases/installer/HYVE-Data-Core-Setup-v1.0.0-win-x64.exe.sha256"
+    },
+    {
+      "type": "zip",
+      "path": "releases/HYVE-Data-Core-v1.0.0-win-x64.zip",
+      "hashPath": "releases/HYVE-Data-Core-v1.0.0-win-x64.zip.sha256"
+    },
+    {
+      "type": "msix",
+      "path": "releases/msix/HYVE-Data-Core-v1.0.0-win-x64.msix",
+      "hashPath": "releases/msix/HYVE-Data-Core-v1.0.0-win-x64.msix.sha256"
+    }
+  ],
+  "hashAlgorithm": "SHA-256",
+  "signing": {
+    "status": "ready-for-certificate",
+    "recommendedTool": "signtool.exe",
+    "timestampServer": "http://timestamp.digicert.com",
+    "commandTemplate": "signtool sign /fd SHA256 /tr http://timestamp.digicert.com /td SHA256 /a <artifact>"
+  }
+}

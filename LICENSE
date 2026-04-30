@@ -1,0 +1,122 @@
+HYVE DATA CORE SOFTWARE LICENSE
+
+Copyright (C) 2026 Anthony S. Owens / VibeSoftware Solutions.
+All rights reserved.
+
+Product: HYVE Data Core
+Creator: Anthony S. Owens
+Publisher: VibeSoftware Solutions
+Location: Wilson, North Carolina, USA
+Contact: mAJIXX@VIBESOFTWARESOLUTIONS.COM
+
+1. License Grant
+
+VibeSoftware Solutions grants you a limited, revocable, non-exclusive,
+non-transferable license to download, install, run, and evaluate HYVE Data
+Core for personal, internal, educational, demonstration, or testing purposes.
+
+2. Ownership
+
+HYVE Data Core, including its source code, binaries, documentation, branding,
+logos, archive format descriptions, Pattern Signature Object concepts, user
+interface, command line tooling, installer materials, and related assets, is
+owned by Anthony S. Owens and VibeSoftware Solutions unless otherwise stated.
+
+This license does not transfer ownership of HYVE Data Core or any related
+intellectual property.
+
+3. Restrictions
+
+You may not, without prior written permission from VibeSoftware Solutions:
+
+- sell, rent, lease, sublicense, or commercially redistribute HYVE Data Core;
+- rebrand, rename, or represent HYVE Data Core as your own product;
+- remove copyright, trademark, authorship, or publisher notices;
+- use HYVE Data Core branding, logos, or names in a misleading way;
+- publish modified builds as official HYVE Data Core releases;
+- incorporate HYVE Data Core source code into another product or service;
+- use HYVE Data Core to provide a paid hosted, managed, or cloud service;
+- bypass licensing, integrity, security, or attribution mechanisms;
+- reverse engineer compiled binaries except where applicable law expressly
+  permits such activity despite this restriction.
+
+4. Source Availability
+
+If the HYVE Data Core source code is made available in a public repository,
+that availability is for transparency, review, education, issue reporting, and
+collaboration discussion only. Public access to the source code does not make
+HYVE Data Core open source, public domain, or free for commercial reuse.
+
+5. Contributions
+
+Unless a separate written contributor agreement is signed, any issue, comment,
+suggestion, patch, pull request, design note, or other contribution submitted
+to the HYVE Data Core project may be used by Anthony S. Owens and
+VibeSoftware Solutions to improve HYVE Data Core without compensation or
+additional permission.
+
+By submitting a contribution, you confirm that you have the right to submit it
+and that it does not knowingly violate another party's rights.
+
+6. Documentation and Public Materials
+
+Public HYVE Data Core documentation, tutorial PDFs, white papers, screenshots,
+release notes, and marketing summaries may be shared unmodified for review,
+education, evaluation, and product discussion, provided that copyright,
+creator, publisher, and contact information remain intact.
+
+Modified versions of public materials may not be distributed in a way that
+suggests they are official HYVE Data Core materials unless approved in writing
+by VibeSoftware Solutions.
+
+7. Third-Party Components
+
+HYVE Data Core may include or depend on third-party libraries, frameworks, or
+tools. Those components remain governed by their own licenses. This license
+applies only to HYVE Data Core materials owned by Anthony S. Owens and
+VibeSoftware Solutions.
+
+8. Security and Data Responsibility
+
+HYVE Data Core is designed to support encrypted, verified, repair-aware local
+archives. You are responsible for your own passwords, keyfiles, backups,
+operating environment, data handling, and compliance obligations.
+
+Lost passwords or missing keyfiles may make protected archives impossible to
+restore. HYVE Data Core is not a substitute for independent backups, endpoint
+security, or professional compliance review.
+
+9. No Warranty
+
+HYVE Data Core is provided "AS IS" and "AS AVAILABLE" without warranties of
+any kind, express or implied, including but not limited to warranties of
+merchantability, fitness for a particular purpose, title, non-infringement,
+data recoverability, uninterrupted operation, or error-free operation.
+
+10. Limitation of Liability
+
+To the maximum extent permitted by law, Anthony S. Owens and VibeSoftware
+Solutions shall not be liable for any direct, indirect, incidental, special,
+consequential, exemplary, or punitive damages; loss of data; loss of profits;
+business interruption; or other losses arising from use of, inability to use,
+or reliance on HYVE Data Core.
+
+11. Termination
+
+This license terminates automatically if you violate its terms. Upon
+termination, you must stop using HYVE Data Core and remove any unauthorized
+copies, modified builds, or redistributed materials under your control.
+
+12. Written Permission
+
+Requests for commercial licensing, redistribution, modification, integration,
+partnerships, or other permissions should be sent to:
+
+mAJIXX@VIBESOFTWARESOLUTIONS.COM
+
+13. Governing Law
+
+This license is intended to be governed by the laws of the State of North
+Carolina, USA, without regard to conflict-of-law principles, unless applicable
+law requires otherwise.
+

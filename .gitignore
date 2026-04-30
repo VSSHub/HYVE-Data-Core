@@ -1,0 +1,43 @@
+# Build output
+bin/
+obj/
+publish/
+TestResults/
+
+# Release artifacts belong in GitHub Releases, not the source repo
+releases/
+
+# Local demo/smoke data
+demo-*/
+*.hyvedata/
+**/*.hyvedata/
+
+# Logs and local runtime noise
+*.log
+*.tmp
+*.bak
+
+# IDE/user files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Local secrets/config
+.env
+*.pfx
+*.p12
+*.key
+tools/usaspending_alerts.local.json
+
+# Generated document QA images
+docs/public/render_*/
+
+# Packages/caches
+*.nupkg
+*.snupkg
+packages/
+__pycache__/
+*.pyc

@@ -1,0 +1,21 @@
+# Text files
+*.cs text
+*.csproj text
+*.slnx text
+*.md text
+*.json text
+*.ps1 text
+*.py text
+*.iss text
+*.svg text
+
+# Binary files
+*.pdf binary
+*.docx binary
+*.png binary
+*.ico binary
+*.exe binary
+*.dll binary
+*.pdb binary
+*.zip binary
+*.msix binary

@@ -1,0 +1,41 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">HYVE Data Core Logo</title>
+  <desc id="desc">A hexagonal encrypted storage core mark beside the HYVE Data Core wordmark.</desc>
+  <defs>
+    <linearGradient id="coreGradient" x1="78" y1="54" x2="240" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#27C7B8"/>
+      <stop offset="0.52" stop-color="#168A68"/>
+      <stop offset="1" stop-color="#F2B84B"/>
+    </linearGradient>
+    <linearGradient id="lineGradient" x1="42" y1="48" x2="252" y2="272" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9BE7DE"/>
+      <stop offset="1" stop-color="#F2B84B"/>
+    </linearGradient>
+    <filter id="softShadow" x="0" y="0" width="312" height="320" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#102029" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#softShadow)">
+    <path d="M160 30L272.6 95V225L160 290L47.4 225V95L160 30Z" fill="#102029"/>
+    <path d="M160 48L257 104V216L160 272L63 216V104L160 48Z" fill="url(#coreGradient)"/>
+    <path d="M160 78L231 119V201L160 242L89 201V119L160 78Z" fill="#102029" fill-opacity="0.92"/>
+    <path d="M160 105L207.6 132.5V187.5L160 215L112.4 187.5V132.5L160 105Z" fill="#F8FBFC"/>
+    <path d="M160 122L192.9 141V179L160 198L127.1 179V141L160 122Z" fill="#102029"/>
+    <circle cx="160" cy="160" r="12" fill="#F2B84B"/>
+    <path d="M112 132L74 110M208 132L246 110M112 188L74 210M208 188L246 210M160 105V62M160 215V258" stroke="url(#lineGradient)" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="74" cy="110" r="10" fill="#F8FBFC"/>
+    <circle cx="246" cy="110" r="10" fill="#F8FBFC"/>
+    <circle cx="74" cy="210" r="10" fill="#F8FBFC"/>
+    <circle cx="246" cy="210" r="10" fill="#F8FBFC"/>
+    <circle cx="160" cy="62" r="10" fill="#F8FBFC"/>
+    <circle cx="160" cy="258" r="10" fill="#F8FBFC"/>
+  </g>
+
+  <g transform="translate(350 88)">
+    <text x="0" y="74" fill="#102029" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="0">HYVE</text>
+    <text x="0" y="140" fill="#168A68" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="0">Data Core</text>
+    <rect x="0" y="164" width="390" height="8" rx="4" fill="#F2B84B"/>
+    <text x="0" y="212" fill="#52636E" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="500" letter-spacing="0">Pattern-Based Encrypted Storage</text>
+  </g>
+</svg>

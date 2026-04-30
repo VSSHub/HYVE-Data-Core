@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Hyve.DataCore\Hyve.DataCore.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>hyvedatacore</AssemblyName>
+    <Product>HYVE Data Core CLI</Product>
+    <Description>Command line tool for HYVE Data Core encrypted, verified, repair-aware archives</Description>
+    <Company>VibeSoftware Solutions</Company>
+    <Authors>Anthony S. Owens</Authors>
+    <Copyright>Copyright (C) 2026 Anthony S. Owens / VibeSoftware Solutions</Copyright>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <ApplicationIcon>..\assets\branding\hyve-data-core.ico</ApplicationIcon>
+  </PropertyGroup>
+
+</Project>

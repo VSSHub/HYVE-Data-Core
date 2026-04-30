@@ -1,0 +1,65 @@
+{
+  "poll_interval_seconds": 300,
+  "lookback_days": 3,
+  "minimum_award_amount": 50000000,
+  "state_file": "tools/usaspending_alerts.state.json",
+  "log_file": "tools/usaspending_alerts.log",
+  "dry_run": false,
+  "filters": {
+    "award_type_codes": ["A", "B", "C", "D"],
+    "naics_prefixes": [
+      "3254",
+      "334",
+      "3364",
+      "3391",
+      "621",
+      "5112",
+      "5182",
+      "5413",
+      "5415",
+      "5417"
+    ],
+    "psc_prefixes": [
+      "A",
+      "B5",
+      "D",
+      "Q",
+      "R4",
+      "65",
+      "66",
+      "70"
+    ],
+    "recipient_denylist_contains": [
+      "AMAZON",
+      "BAE SYSTEMS",
+      "BOEING",
+      "GENERAL DYNAMICS",
+      "HII",
+      "HUNTINGTON INGALLS",
+      "L3HARRIS",
+      "LEIDOS",
+      "LOCKHEED",
+      "NORTHROP",
+      "OPTUM",
+      "RAYTHEON",
+      "RTX",
+      "SCIENCE APPLICATIONS INTERNATIONAL",
+      "SAIC"
+    ],
+    "recipient_allowlist_contains": []
+  },
+  "alerts": {
+    "console": true,
+    "webhook_url": "",
+    "email": {
+      "enabled": false,
+      "smtp_host": "smtp.example.com",
+      "smtp_port": 587,
+      "smtp_username": "",
+      "smtp_password_env": "USASPENDING_ALERT_SMTP_PASSWORD",
+      "from": "alerts@example.com",
+      "to": ["you@example.com"],
+      "use_tls": true
+    }
+  }
+}

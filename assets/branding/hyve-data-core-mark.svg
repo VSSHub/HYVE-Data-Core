@@ -1,0 +1,29 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">HYVE Data Core Mark</title>
+  <desc id="desc">A hexagonal encrypted storage core mark with connected verification nodes.</desc>
+  <defs>
+    <linearGradient id="coreGradient" x1="120" y1="80" x2="390" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#27C7B8"/>
+      <stop offset="0.52" stop-color="#168A68"/>
+      <stop offset="1" stop-color="#F2B84B"/>
+    </linearGradient>
+    <linearGradient id="lineGradient" x1="76" y1="74" x2="420" y2="438" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9BE7DE"/>
+      <stop offset="1" stop-color="#F2B84B"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#F8FBFC"/>
+  <path d="M256 48L436.1 152V360L256 464L75.9 360V152L256 48Z" fill="#102029"/>
+  <path d="M256 80L408.4 168V344L256 432L103.6 344V168L256 80Z" fill="url(#coreGradient)"/>
+  <path d="M256 128L367 192V320L256 384L145 320V192L256 128Z" fill="#102029" fill-opacity="0.92"/>
+  <path d="M256 170L330.5 213V299L256 342L181.5 299V213L256 170Z" fill="#F8FBFC"/>
+  <path d="M256 197L303.6 224.5V287.5L256 315L208.4 287.5V224.5L256 197Z" fill="#102029"/>
+  <circle cx="256" cy="256" r="20" fill="#F2B84B"/>
+  <path d="M181 213L119 177M331 213L393 177M181 299L119 335M331 299L393 335M256 170V99M256 342V413" stroke="url(#lineGradient)" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="119" cy="177" r="18" fill="#F8FBFC"/>
+  <circle cx="393" cy="177" r="18" fill="#F8FBFC"/>
+  <circle cx="119" cy="335" r="18" fill="#F8FBFC"/>
+  <circle cx="393" cy="335" r="18" fill="#F8FBFC"/>
+  <circle cx="256" cy="99" r="18" fill="#F8FBFC"/>
+  <circle cx="256" cy="413" r="18" fill="#F8FBFC"/>
+</svg>

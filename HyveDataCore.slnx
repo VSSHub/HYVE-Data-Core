@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Hyve.DataCore.Cli/Hyve.DataCore.Cli.csproj" />
+  <Project Path="Hyve.DataCore.Desktop/Hyve.DataCore.Desktop.csproj" />
+  <Project Path="Hyve.DataCore.Tests/Hyve.DataCore.Tests.csproj" />
+  <Project Path="Hyve.DataCore/Hyve.DataCore.csproj" />
+</Solution>
